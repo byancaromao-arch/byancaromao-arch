@@ -8,7 +8,7 @@
 
 ## Sobre mim
 
-Sou formada em Fisioterapia desde 2017, com especializações em Fisioterapia Hospitalar e Gestão Hospitalar.
+Sou formada em Fisioterapia pela Universidade Cidade de São Paulo desde 2017, com especializações em Fisioterapia Hospitalar pelo Hospital das Clínicas da Faculdade de Medicina da USP e Gestão Hospitalar pela Universidade Anhembi Morumbi.
 
 Atualmente estou em transição de carreira para a área de Dados, unindo minha experiência na área da saúde com análise de dados para gerar insights e apoiar a tomada de decisão.
 
